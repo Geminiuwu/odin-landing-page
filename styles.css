@@ -96,8 +96,9 @@ a {
 }
 
 button {
-    background-color: #3882F6;
+    background-color: #2a61bb;
     color: #F9FAF8;
+    cursor: pointer;
 }
 
 .top-button {
@@ -107,29 +108,125 @@ button {
     width: 120px;
     height: 30px;
 }
-/*where we are*/
+
+.images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 500px;
+}
+
 .images h2 {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
 }
 
+.photo {
+    width: 200px;
+    height: 300px;
+    border: 5px solid #2a61bb;
+    border-radius: 8px;
+}
+
+.photos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.photo-subtext {
+    width: 200px;
+}
+
 .testimonial {
     background-color: #E5E7EB;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quote,
+.name {
+    width: 800px;
+    margin: 0;
 }
 
 .quote {
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
     font-size: 36px;
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
 }
 
-.sign-up {
-    background-color: #3882F6;
+.name {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    font-weight: 900;
+    font-size: 24px;
 }
 
+.sign-up{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.box {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2a61bb;
+    height: 150px;
+    width: 900px;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+.action-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    margin-left: 70px;
+}
+
+.bottom-button {
+    font-size: 20px;
+    margin-right: 70px;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    width: 150px;
+    height: 40px;
+}
+
+.action {
+    font-size: 24px;
+}
+
+.action,
+.action-subtext {
+    margin: 0px;
+    padding: 0px;
+}
 
 .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #1F2937;
+    color: #F9FAF8;
 }
